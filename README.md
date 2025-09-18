@@ -18,7 +18,8 @@ This plugin implements the OAuth2 flow for the following providers:
 composer require nerdcel/kirby-oauth2-email
 ```
 
-Or download the [latest release](https://github.com/nerdcel/kirby-oauth2-email/releases) unzip it, copy it to `site/plugins/kirby-oauth2-email`.
+~~Or download the [latest release](https://github.com/nerdcel/kirby-oauth2-email/releases) unzip it, copy it to `site/plugins/kirby-oauth2-email`.~~
+Please use composer to install this plugin.
 
 ## Setup your OAuth2 provider
 
@@ -42,7 +43,7 @@ Edit your `config.php` and add the following lines:
     'client-id' => 'your-client-id',
     'client-secret' => 'your-client-secret',
     'tenant-id' => 'your-tenant-id', // only for azure
-    'refresh-token' => 'your-refresh-token', // received from the first login
+    'refresh-token' => 'your-refresh-token', // visit https://your-site.tld/callback-path once to authorize at your provider and receive the refresh token 
 ]
 ```
 
